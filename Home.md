@@ -14,6 +14,10 @@
 
 ![](https://github.com/sendtorrk/sat_web_ui/blob/develop/doc/sat_add_note.png)
 
+# List Teams & Assets
+
+![](https://github.com/sendtorrk/sat_web_ui/blob/develop/doc/sat_main2.png)
+
 # List Asset Notes
 
 ![](https://github.com/sendtorrk/sat_web_ui/blob/develop/doc/sat_notes.png)
